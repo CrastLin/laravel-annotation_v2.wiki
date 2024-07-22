@@ -7,3 +7,15 @@
 
 * [Laravel5.8 + PHP7.x 系列的 laravel-annotation 传送 ](https://github.com/CrastLin/laravel-annotation)
 * [Laravel5.8 + PHP7.x 系列的 laravel-annotation使用demo](https://github.com/CrastLin/laravel-annotation-demo)
+
+## 1、环境和安装
+### 1.1. 环境要求
+- 由于使用了[PHP8.1和枚举特性](https://www.php.net/releases/8.1/en.php)，因此PHP版本最低要求 >= 8.1，框架版本使用的是 Laravel 9.x ([LeanKu Laravel9.x中文文档](https://learnku.com/docs/laravel/9.x))
+
+### 1.2. 安装依赖包
+````shell
+composer require crastlin/laravel-annotation_v2:v1.0.7-alpha
+```` 
+> Tips: 也可以在composer.json的 require内定义：`"crastlin/laravel-annotation_v2": "^v1.0.7-alpha"`
+
+
