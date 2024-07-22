@@ -18,7 +18,7 @@ composer require crastlin/laravel-annotation_v2:v1.0.7-alpha
 
 ## 2、初始化配置文件
 
-#### 输入以下命令创建注解配置: config/annotation.php
+- 输入以下命令创建注解配置: config/annotation.php
 
 ````shell
 sudo -u www php artisan annotation:config
